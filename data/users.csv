@@ -1,0 +1,5 @@
+user_id,name,purchases,search_history,cart_items,ratings
+U1,Tanisa,"P301|P302","python|dsa|coding interview","P304|P103","P301:5|P302:5|P103:4"
+U2,Riya,"P201|P203","shoes|summer fashion|tshirt","P205","P201:4|P203:5|P205:4"
+U3,Ayan,"P101|P102","keyboard|gaming mouse|headphones","P103|P105","P101:5|P102:5|P103:4"
+U4,Neha,"P401|P402","skincare|moisturizer|hair care","P403","P401:4|P402:5|P403:4"

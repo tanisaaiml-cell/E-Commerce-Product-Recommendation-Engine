@@ -1,0 +1,14 @@
+E-Commerce Product Recommendation Report
+================================================
+Generated on: 2026-06-06 01:11:27
+User: Rimi (U1)
+Purchases: P301, P302
+Search History: python, dsa, coding interview
+Cart Items: P304, P103
+
+Top Recommendations:
+1. Database Systems Book | Books | ₹799.0 | Rating 4.4 | Score 4.3412 | Reason: related to cart item Database Systems Book, similar to Data Structures Book, similar to Python Programming Book
+2. Machine Learning Book | Books | ₹1199.0 | Rating 4.6 | Score 3.7068 | Reason: related to cart item Database Systems Book, similar to Data Structures Book, similar to Python Programming Book
+3. Bluetooth Headphones | Electronics | ₹3499.0 | Rating 4.6 | Score 2.793 | Reason: related to cart item Bluetooth Headphones
+4. Wireless Mouse | Electronics | ₹799.0 | Rating 4.5 | Score 2.0957 | Reason: related to cart item Bluetooth Headphones
+5. Mechanical Keyboard | Electronics | ₹2499.0 | Rating 4.7 | Score 2.076 | Reason: related to cart item Bluetooth Headphones

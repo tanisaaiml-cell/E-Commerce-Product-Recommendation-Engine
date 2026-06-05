@@ -1,0 +1,14 @@
+E-Commerce Product Recommendation Report
+================================================
+Generated on: 2026-06-06 02:32:31
+User: Riya (U2)
+Purchases: P201, P203
+Search History: shoes, summer fashion, tshirt
+Cart Items: P205
+
+Top Recommendations:
+1. Sunglasses | Fashion | ₹2999.0 | Rating 4.3 | Score 4.9147 | Reason: matches search history, related to cart item Sunglasses, similar to Cotton T-Shirt, similar to Running Shoes
+2. Denim Jacket | Fashion | ₹2499.0 | Rating 4.5 | Score 3.3217 | Reason: related to cart item Sunglasses, similar to Cotton T-Shirt, similar to Running Shoes
+3. Backpack | Fashion | ₹1599.0 | Rating 4.4 | Score 3.179 | Reason: related to cart item Sunglasses, similar to Cotton T-Shirt, similar to Running Shoes
+4. Dumbbell Set | Sports | ₹1999.0 | Rating 4.6 | Score 1.4252 | Reason: high product rating
+5. Yoga Mat | Sports | ₹999.0 | Rating 4.5 | Score 1.3967 | Reason: high product rating
